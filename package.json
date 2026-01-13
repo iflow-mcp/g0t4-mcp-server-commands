@@ -1,8 +1,7 @@
 {
-    "name": "mcp-server-commands",
+    "name": "@iflow-mcp/g0t4-mcp-server-commands",
     "version": "0.6.0",
     "description": "An MCP server to run arbitrary commands",
-    "private": false,
     "type": "module",
     "bin": {
         "mcp-server-commands": "./build/index.js"
